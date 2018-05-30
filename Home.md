@@ -1,4 +1,3 @@
-Welcome to the fuse-netcdf wiki!
+## Welcome to the fuse-netcdf wiki!
 
-Here is the original project plan for reference
-Here is @dvalters' proposal
+Links to the proposal(s) are to the right in the sidebar
